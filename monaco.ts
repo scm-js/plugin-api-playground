@@ -19,7 +19,7 @@
 import type * as Monaco from "monaco-editor";
 import { extraLibs } from "./types";
 
-export const DIST_TAG = "monaco-0.56.0-2";
+export const DIST_TAG = "monaco-0.56.0-3";
 export const DEFAULT_DIST = `https://cdn.jsdelivr.net/gh/scm-js/plugin-trigscript@${DIST_TAG}/dist`;
 /** The plugin storage key that overrides where the bundle is fetched from (development: a local server). */
 export const DIST_STORAGE_KEY = "monacoDist";
